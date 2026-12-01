@@ -89,7 +89,8 @@ PROCEDURE:
 3.	Measure the output wave frequency and amplitude
 
 ## OUTPUT
-PASTE UR GRAPH 
+<img width="1600" height="894" alt="wein bridge" src="https://github.com/user-attachments/assets/b4b4f01f-62e6-461f-b13b-7c8827703d2c" />
+
 
 ## RESULT
 Thus the RC Phase Shift and Wien Bridge oscillators are designed and tested using op-amp IC 741.
