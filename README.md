@@ -43,21 +43,14 @@ The frequency of oscillation is given by fo = 1/2πRC
 
 | S.NO | Amplitude (Volts) | Time Period (ms) | Frequency (Hz) |
 |------|-------------------|------------------|----------------|
-| 1    |                   |                  |                |
-| 2    |                   |                  |                |
-| 3    |                   |                  |                |
-| 4    |                   |                  |                |
-| 5    |                   |                  |                |
+| 1    |  2.24V            |  0.25ms          |  1.46KHz       |
 
 ## RC PHASE SHIFT
 
 | S.NO | Amplitude (Volts) | Time Period (ms) | Frequency (Hz) |
 |------|-------------------|------------------|----------------|
-| 1    |                   |                  |                |
-| 2    |                   |                  |                |
-| 3    |                   |                  |                |
-| 4    |                   |                  |                |
-| 5    |                   |                  |                |
+| 1    | 6.84V             |  5ms             |    50Hz        |
+
 
 ## DESIGN:
 ## RC PHASE SHIFT OSCILLATOR
@@ -89,7 +82,8 @@ PROCEDURE:
 3.	Measure the output wave frequency and amplitude
 
 ## OUTPUT
-<img width="1600" height="894" alt="wein bridge" src="https://github.com/user-attachments/assets/b4b4f01f-62e6-461f-b13b-7c8827703d2c" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-21 at 1 02 21 PM" src="https://github.com/user-attachments/assets/961d438b-9267-464b-bfd7-285e0f7fb9bb" />
+
 
 
 ## RESULT
